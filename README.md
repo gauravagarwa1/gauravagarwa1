@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:171D3B,50:355C9A,100:6C63FF&height=190&section=header&text=Gaurav%20Agarwal&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=Aspiring%20Software%20Developer%20%7C%20MCA%20Student&descAlignY=58&descSize=16" alt="Gaurav Agarwal profile banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:171D3B,50:355C9A,100:6C63FF&height=190&section=header&text=Gaurav%20Agarwal&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Development%20%7C%20MCA%20Student&descAlignY=58&descSize=16" alt="Gaurav Agarwal profile banner" />
   <p>
     <a href="https://gauravagarwa1.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
     <a href="https://www.linkedin.com/in/gauravagarwa1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -7,63 +7,63 @@
   </p>
 </div>
 
-## About Me
+## About
 
-I'm an MCA student at **Alliance University, Bengaluru**, and an aspiring software developer with hands-on experience building web applications, backend services, and Python-based projects. I enjoy solving practical problems, learning new technologies, and turning ideas into useful software.
+I'm an MCA student at **Alliance University, Bengaluru**, interested in building practical web applications, backend services, and data-driven tools. I enjoy taking a problem from an idea to a working prototype, then improving the code, usability, and documentation.
 
-- 🎓 **Education:** Master of Computer Applications (MCA), Alliance University — currently pursuing
-- 💻 **Focus:** Software development, web development, backend systems, and data-oriented applications
-- 🧠 **Currently strengthening:** Data structures, algorithms, databases, and software engineering fundamentals
-- 🤝 **Approach:** Problem-solving, teamwork, and continuous learning
+- 🎓 **Education:** Master of Computer Applications (MCA) — currently pursuing
+- 💻 **Focus areas:** Full-stack development, backend development, databases, and applied analytics
+- 🧩 **Working style:** Build, test, document, and iterate
 
-## Technical Skills
+## Technologies used across my projects
 
-**Programming languages**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+**Languages:** Python · JavaScript · TypeScript · HTML · CSS
 
-**Web and backend**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+**Frontend:** React · Next.js · Vite · Tailwind CSS · Bootstrap
 
-**Databases, messaging, and tools**  
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+**Backend and APIs:** Flask · Node.js · Express
 
-## Selected Projects
+**Data and persistence:** SQLite · MongoDB · PostgreSQL · SQLAlchemy
+
+**Developer tools:** Git · GitHub · npm
+
+## Featured projects
 
 ### [ReliefLink India — Disaster Relief & Resource Coordination](https://github.com/gauravagarwa1/FFT_Relieflink_Capstone_Project)
-**HTML · CSS · JavaScript · Node.js · Express · MongoDB**
+**Node.js · Express · MongoDB · JavaScript · Leaflet**
 
-A role-based platform for administrators, NGOs, shelter managers, donors, volunteers, and beneficiaries to coordinate disaster reports, resource needs, offers, pledges, and delivery tracking. Includes API-backed persistence, review and verification workflows, map-based needs visualization, and CSV/JSON export support.
+A role-based prototype for coordinating incident reports, resource requests, donor offers, pledges, and delivery updates. Includes separate review workflows, map-based needs visualization, and CSV/JSON export. This is a prototype and not a production emergency-response service.
+
+### [Project Phoenix — Student Development Platform](https://github.com/gauravagarwa1/PROJECT-PHOENIX)
+**Next.js · React · TypeScript · Tailwind CSS**
+
+A multi-role student-development prototype with student, teacher, parent, counsellor, administrator, and recruiter portals. Demonstrates project workflows, learning journeys, feedback, analytics, and consent-oriented job discovery. Demo authentication and browser-local persistence are clearly identified in the project documentation.
+
+### [Parkside Smart Parking](https://github.com/gauravagarwa1/parkside-smartparking-app)
+**Python · Flask · SQLAlchemy · SQLite · PostgreSQL**
+
+A parking-management application with driver registration, space availability, reservations, booking history, and administrator tools. Includes API endpoints and unit tests.
+
+### [Campus Library Desk](https://github.com/gauravagarwa1/Python_Librarian)
+**Python · Flask · SQLite · Bootstrap**
+
+A college-library application with student and librarian workspaces, a searchable catalogue, book issuing and returns, loan limits, overdue fines, and temporary login lockouts.
 
 ### [VerifAI — Curated Official-Source Search Portal](https://github.com/gauravagarwa1/Verified-Search-Engines)
-**Python · Flask · HTML · CSS · JavaScript · SQLite**
+**Python · Flask · SQLite · JavaScript**
 
-A searchable directory of government and public-institution portals with category and country filters, sorting, saved sources, and search history. Includes account functionality with password hashing and SQLite-backed storage. Designed as a curated portal directory, not a live web crawler.
+A searchable catalogue of government and public-institution portals with category and country filters, saved sources, and search history. It searches a curated catalogue; it is not a live web crawler or a fact-verification engine.
 
-### [Project Phoenix — Student Learning & Analytics Dashboard](https://github.com/gauravagarwa1/PROJECT-PHOENIX)
-**Python · Flask · SQLite · JavaScript · Data Visualization**
+### [PriviaChat — Messaging UI Prototype](https://github.com/gauravagarwa1/priviachat-ui-ux-design-project)
+**React · TypeScript · Vite · Tailwind CSS**
 
-A student and teacher workspace for project workflows, assignment submission and evaluation, notifications, career guidance, and analytics. Supports multi-file dataset uploads, data exploration, data-quality summaries, generated charts, and CSV export.
+A privacy-oriented messaging interface prototype with chat, QR contact, folders, profile, and settings screens. The repository documents the current prototype scope rather than claiming production-grade encryption or messaging delivery.
 
-### Face Recognition Attendance System
-**Python · OpenCV · face-recognition · CSV/JSON**
+### [Frontend Practice Projects](https://github.com/gauravagarwa1/FFT_Gaurav)
+Standalone HTML, CSS, and JavaScript exercises including a portfolio page, to-do list, weather lookup, and transition/animation examples.
 
-A face-recognition attendance prototype designed to reduce manual attendance recording and support automated identification and data logging.
+### [Data Science Coursework](https://github.com/gauravagarwa1/ADST_Gaurav)
+Notebook-based mini projects and case studies covering exploratory analysis, regression, and datasets.
 
 ## Achievements
 
@@ -74,22 +74,18 @@ A face-recognition attendance prototype designed to reduce manual attendance rec
 - Attended the National Workshop on Artificial Intelligence: Education and Healthcare Perspective (May 2024)
 - Participated in Startup Manthan 3.0 — Assam Chapter
 
-## GitHub Overview
+## GitHub activity
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=gauravagarwa1&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gauravagarwa1&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=gauravagarwa1&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</div>
+## Connect
 
-## Let's Connect
-
-- 🌐 Portfolio: [gauravagarwa1.vercel.app](https://gauravagarwa1.vercel.app)
-- 💼 LinkedIn: [linkedin.com/in/gauravagarwa1](https://www.linkedin.com/in/gauravagarwa1/)
-- 💻 GitHub: [github.com/gauravagarwa1](https://github.com/gauravagarwa1)
+- 🌐 [Portfolio](https://gauravagarwa1.vercel.app)
+- 💼 [LinkedIn](https://www.linkedin.com/in/gauravagarwa1/)
+- 💻 [GitHub](https://github.com/gauravagarwa1)
 
 <div align="center">
   <i>Building consistently. Learning continuously. Improving with every project.</i>
