@@ -86,6 +86,7 @@ Notebook-based mini projects and case studies covering exploratory analysis, reg
 - 🌐 [Portfolio](https://gauravagarwa1.vercel.app)
 - 💼 [LinkedIn](https://www.linkedin.com/in/gauravagarwa1/)
 - 💻 [GitHub](https://github.com/gauravagarwa1)
+- 🖼️ [GitHub profile page screenshot](docs/screenshots/01-github-profile-page.png)
 
 <div align="center">
   <i>Building consistently. Learning continuously. Improving with every project.</i>
